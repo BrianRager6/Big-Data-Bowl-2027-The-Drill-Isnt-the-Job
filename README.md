@@ -18,9 +18,9 @@ Read the full essay in [essay.md](the-drill-isnt-the-job/essay.md), or see the c
 
 | File | What It Is |
 | --- | --- |
-| [essay.md](the-drill-isnt-the-job/essay.md) | The full essay |
+| [Official Writeup](the-drill-isnt-the-job/Official%20Writeup.md) | The full writeup |
 | [code/big_data_bowl_code.qmd](the-drill-isnt-the-job/code/big_data_bowl_code.qmd) | The R code, for RStudio |
-| [code/The_Drill_Isnt_the_Job_Kaggle.ipynb](the-drill-isnt-the-job/code/The_Drill_Isnt_the_Job_Kaggle.ipynb) | The same analysis, set up to run on Kaggle |
+| [code/The_Drill_Isnt_the_Job.ipynb](the-drill-isnt-the-job/code/The_Drill_Isnt_the_Job.ipynb) | The same analysis, set up to run on Kaggle |
 | [images](the-drill-isnt-the-job/images) | The chart and the two GIFs |
 
 ## How to Run the Code in RStudio
