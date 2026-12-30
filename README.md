@@ -12,7 +12,7 @@ Our NFL Big Data Bowl 2027 project. We compared the drop drill offensive linemen
 2. **A lineman’s drill numbers mostly don’t match his own NFL pass sets.**
 3. **Balance matters a little, and the drill data can’t show it.** The Combine tracking doesn’t record which way a lineman is facing.
 
-Read the full essay in [essay.md](the-drill-isnt-the-job/essay.md), or see the code with its results in our [Kaggle notebook](https://www.kaggle.com/code/brianrager/the-drill-isn-t-the-job).
+Read the full essay in our [Official Writeup](the-drill-isnt-the-job/Official%20Writeup.md), or see the code with its results in our [Kaggle notebook](https://www.kaggle.com/code/brianrager/the-drill-isn-t-the-job).
 
 ## What’s in Here
 
